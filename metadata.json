@@ -1,0 +1,6 @@
+{
+  "name": "CodeFrame — 程式碼分享卡片生成器",
+  "description": "即時程式碼語法高亮與高解析度社群分享卡片生成器，支援多語言、多主題、視窗樣式與一鍵 PNG 匯出。",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
